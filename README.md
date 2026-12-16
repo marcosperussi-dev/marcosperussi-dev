@@ -17,6 +17,8 @@ Desenvolvo sites, portais e sistemas de **multi-atendimento com IA Generativa** 
 - Gestor Ágil de Projetos — Universidade de São Paulo (USP)
 - Extensão em Inteligência Artificial e Ciência da Computação — USP
 - Salesforce Certified Agentforce Specialist
+- Salesforce Adventurer
+- Especialista em Integração de Tecnologias
 - Especialista em Tráfego Pago — certificado Pedro Sobral
 - Jornalista
 - Repórter Cinematográfico
