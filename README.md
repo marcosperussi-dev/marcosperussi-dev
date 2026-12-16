@@ -4,6 +4,21 @@
 
 Desenvolvo sites, portais e sistemas de **multi-atendimento com IA Generativa** para comércio, indústria e instituições católicas. São **mais de 500 projetos entregues**, com foco em transformar atendimento e presença digital em resultado.
 
+## 🎓 Formações e especialidades
+
+- Engenheiro Mecânico
+- Engenheiro de Automação
+- Analista de Sistemas
+- Tech Lead
+- Especialista em IA e Machine Learning
+- Inteligência Artificial
+- Estrategista Sênior pela Meta — WhatsApp
+- Marketing Estratégico
+- Jornalista
+- Repórter Cinematográfico
+- Técnico de Som (FOH e Monitor)
+- vMix · OBS Studio · CastDeck
+
 ## 🚀 O que eu faço
 
 - **Sites e portais** em WordPress — rápidos, otimizados para SEO e prontos para vender
