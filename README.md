@@ -24,9 +24,20 @@ Desenvolvo sites, portais e sistemas de **multi-atendimento com IA Generativa** 
 
 ## 💡 Projetos em destaque
 
-- **Grupo Perussi PDF Flipbook** — plugin WordPress que exibe PDFs com efeito de folhear páginas, leve e com botão no editor de posts
-- **Vela Virtual** — sistema de velas virtuais com intenções de oração, compartilhamento e envio por WhatsApp/e-mail
-- **Formulário de Contato Grupo Perussi** — construtor de formulários com envio para vários e-mails e WhatsApp, anexo e registro de envios
+### Plugins WordPress
+
+- **[Vela Virtual – Grupo Perussi](https://github.com/marcosperussi-dev/vela-virtual)** — velas virtuais com intenções de oração, mural público, compartilhamento e envio do card por e-mail e WhatsApp
+- **[PDF Flipbook – Grupo Perussi](https://github.com/marcosperussi-dev/grupo-perussi-pdf-flipbook)** — exibe PDF com efeito de folhear páginas, leve e com botão no editor de posts
+- **[Formulário de Contato – Grupo Perussi](https://github.com/marcosperussi-dev/formulario-contato-grupo-perussi)** — vários formulários com construtor de campos, anexo e envio por e-mail e WhatsApp
+- **[Liturgia Diária – Grupo Perussi](https://github.com/marcosperussi-dev/liturgia-diaria-grupo-perussi)** — liturgia completa da CNBB, data de hoje em Brasília e seletor de datas
+- **[Santo do Dia – Grupo Perussi](https://github.com/marcosperussi-dev/santo-do-dia-grupo-perussi)** — santo do dia do Vatican News, com imagem, história completa e seletor de datas
+- **[Orações – Grupo Perussi](https://github.com/marcosperussi-dev/oracoes-grupo-perussi)** — Orações das Horas em áudio e as demais orações do Vatican News em português
+- **[Festas Litúrgicas – Grupo Perussi](https://github.com/marcosperussi-dev/festas-liturgicas-grupo-perussi)** — festas litúrgicas do Vatican News por mês, com imagem e história completa
+- **[Google Fotos – Grupo Perussi](https://github.com/marcosperussi-dev/google-fotos-grupo-perussi)** — exibe álbum público do Google Fotos em grade, carrossel, slideshow e outros modos
+- **[Missas de Natal e Ano Novo – Grupo Perussi](https://github.com/marcosperussi-dev/missas-natal-grupo-perussi)** — paróquias cadastram os horários das missas, com busca por forania e cidade
+
+### Automação com IA
+
 - **Atendimento inteligente no Instagram e WhatsApp** — agentes de IA integrados ao CRM, respondendo clientes em tempo real
 
 ## 📫 Vamos conversar?
