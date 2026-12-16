@@ -14,6 +14,10 @@ Desenvolvo sites, portais e sistemas de **multi-atendimento com IA Generativa** 
 - Inteligência Artificial
 - Estrategista Sênior pela Meta — WhatsApp
 - Marketing Estratégico
+- Gestor Ágil de Projetos — Universidade de São Paulo (USP)
+- Extensão em Inteligência Artificial e Ciência da Computação — USP
+- Salesforce Certified Agentforce Specialist
+- Especialista em Tráfego Pago — certificado Pedro Sobral
 - Jornalista
 - Repórter Cinematográfico
 - Técnico de Som (FOH e Monitor)
